@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+.env
+# 本地数据默认在 ~/.dou-butler，不在仓库里；以防有人把 DOU_BUTLER_HOME 设到项目内
+.dou-butler/

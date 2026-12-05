@@ -1,0 +1,19 @@
+{
+  "name": "dou-butler",
+  "version": "1.0.0",
+  "description": "AI 抖管家：基于抖音官方 douyin-open-cli 的本地网页工作台——作品数据看板、AI 复盘、收藏灵感库",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AA5768/dou-butler.git"
+  }
+}
